@@ -18,7 +18,7 @@ These plugins *must* be activated for FinAid Utilities plugin to function proper
 ### Supported plugins
 The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with FinAid Utilities plugin.
 
-For more information on how these plugins are extended in FinAid Utilities plugin, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
+For more information on how these plugins are extended in FinAid Utilities plugin, please see our [[Plugin Extensions and Overrides docs|Plugin Functionality#plugin-extensions-and-overrides]].
 
 - [UCF Post List Shortcode plugin](https://github.com/UCF/UCF-Post-List-Shortcode)
 
