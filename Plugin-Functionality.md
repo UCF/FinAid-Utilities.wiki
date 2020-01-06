@@ -12,6 +12,13 @@ The FinAid Utilities plugin provides built-in compatibility for the plugins list
 #### Grouped post list layout
 Adds a new layout, `grouped`, along with a unique set of shortcode attributes that allow you to generate a list of posts grouped by subterms of a given taxonomy term.  This functionality is particularly useful for displaying grouped lists of downloadable forms ([Documents](https://github.com/UCF/UCF-Document-Plugin)).
 
+##### New Attributes:
+| _Option_ | _Description_ | _Default_ |
+| -------- | ------------- | --------- |
+| `group_by_subterm` | (Boolean) Specify whether results should be grouped by subterms. | `false` |
+| `group_by_subterm_tax` | The taxonomy of the term whose subterms should be used for grouping. | "grouped" |
+| `group_by_subterm_term` | The term whose subterms should be used for grouping. | |
+
 ##### Examples:
 - Display all Documents under the "2019-2020 Forms" Directory, grouped by all "2019-2020 Forms" subterms.
 
