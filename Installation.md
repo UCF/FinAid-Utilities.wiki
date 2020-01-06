@@ -6,21 +6,21 @@
 
 ## Installation requirements
 
-This plugin is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+. {{Modify version numbers as needed!}}
+This plugin is developed and tested against WordPress 5.2.3+ and PHP 7.3+.
 
 While this plugin should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
 ### Required plugins
 These plugins *must* be activated for FinAid Utilities plugin to function properly.
 
-{{Bulleted list of required plugins + links to readmes/documentation here}}
+- n/a
 
 ### Supported plugins
 The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with FinAid Utilities plugin.
 
 For more information on how these plugins are extended in FinAid Utilities plugin, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+- [UCF Post List Shortcode plugin](https://github.com/UCF/UCF-Post-List-Shortcode)
 
 -----
 
@@ -52,9 +52,7 @@ Before getting started: make sure you've satisfied all the [installation require
 
 2. Activate the plugin: from your site's admin, click "Plugins" in the admin menu, find FinAid Utilities plugin in the list of plugins, and click "Activate".
 
-3. Configure the plugin: Navigate to Settings > FinAid Utilities plugin{{Update this path as necessary!!}}, and update any default plugin settings as necessary for your site.  See the [[plugin settings docs|Settings]] for detailed information on available options.
-
-That's it! Now you're ready to start using this plugin.
+That's it! The plugin requires no further configuration.
 
 ** Note that this plugin is not deployed to the WordPress plugin directory, and therefore will not notify you of plugin updates, unless you are using Github Updater.  You are responsible for keeping your copy of this plugin up-to-date with bugfixes and other new releases.
 
