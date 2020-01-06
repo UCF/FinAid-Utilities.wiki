@@ -8,7 +8,7 @@
 
 The FinAid Utilities plugin provides built-in compatibility for the plugins listed below.  The extensions or overrides provided by this plugin are also noted:
 
-## UCF Post List Shortcode
+## [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode)
 ### Grouped post list layout
 Adds a new layout, `grouped`, along with a unique set of shortcode attributes that allow you to generate a list of posts grouped by subterms of a given taxonomy term.  This functionality is particularly useful for displaying grouped lists of downloadable forms ([Documents](https://github.com/UCF/UCF-Document-Plugin)).
 
@@ -24,4 +24,5 @@ Adds a new layout, `grouped`, along with a unique set of shortcode attributes th
 
 ## Other Functionality
 
-- 
+### Taxonomy Archive Redirects
+Because the Financial Aid website doesn't utilize WordPress's built-in archives for categories and tags, this plugin automatically redirects all requests for these archives to the site homepage.
