@@ -2,4 +2,4 @@
 
 [[Installation]]
 
-[[Plugin Extensions and Overrides]]
+[[Plugin Functionality]]
