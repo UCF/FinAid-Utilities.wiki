@@ -5,7 +5,7 @@ Welcome to the FinAid Utilities plugin wiki! This documentation is intended for 
 
 ## About this plugin
 
-The FinAid Utilities plugin is a WordPress plugin developed by UCF Web Communications and managed by the UCF Office of Student Financial Assistance.  It is intended for use solely on UCF's Financial Aid website in conjunction with the [FinAid Child Theme](https://github.com/UCF/FinAid-Child-Theme).
+The FinAid Utilities plugin is a WordPress plugin developed by UCF Web Communications in collaboration with the Office of Student Financial Assistance.  It is intended for use solely on UCF's Financial Aid website in conjunction with the [FinAid Child Theme](https://github.com/UCF/FinAid-Child-Theme).
 
 ### Project goals
 Adds additional functionality to the UCF Financial Aid website as necessary when features are not appropriate for inclusion within the [FinAid Child Theme](https://github.com/UCF/FinAid-Child-Theme).
